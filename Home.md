@@ -18,7 +18,7 @@ and many more. This is useful for renters because you'll quickly get an idea if 
 
 Some listings also further discriminate with a suffix that's based on if the property is _attached_ or _detached_ to another building. For example, the subtype CONDO/D means "Condo, (D)etached". The subtype TWNHS/A means "Townhouse, (A)ttached". If you hate noise coming from your shitty neighbors and loud TV/relationship arguments, you might want to filter only by (D)etached properties.
 
-# Rental Terms
+## Rental Terms
 This describes the length of the lease for the property.
 
 | Rental Term     | Description |
