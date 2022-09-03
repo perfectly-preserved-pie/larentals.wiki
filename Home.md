@@ -1,3 +1,8 @@
+## Listing ID
+This is a unique alphanumerical ID that belongs to the property and is how it's listed on various MLS and realtor websites like Zillow, Redfin, Berkshire Hathaway, Trulia, etc. You can plug the ID into _any_ realtor site and it'll return the exact same property. It's a useful consistency.
+
+For this website, the Listing ID links to the listing on [Berkshire Hathaway Home Services](https://www.bhhscalifornia.com/). Because realtors aren't required to post their property on a specific MLS (or any at all!), sometimes this link will be broken. But if the listing is available, you can get additional details like interior amenities, furniture, etc. along with the realtor-provided fluff piece about how _awesome_ and _amazing_ the specific property is. 
+
 ## Physical Sub Type
 Real estate listings often have the property type to describe the type of property for sale or rent. These types include
 
