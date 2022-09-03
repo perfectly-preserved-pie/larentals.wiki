@@ -22,3 +22,14 @@ MO | Monthly
 12M | Yearly (12 Months)
 24M | 2 years
 NG | Negotiable
+
+## Bedrooms/Bathrooms
+This syntax is split into 5 parts:  (beds) / (total baths), (full baths) , (half bath), (three quarter bath)
+A property that says "2/2,1,1,0" would mean:
+* 2 beds
+* 2 total bathrooms
+* 1 full bathroom
+* 1 half bathroom
+* 0 three-quarter bathrooms
+
+Wondering what counts as a "full" bathroom? [Check out this article.](https://www.realtor.com/advice/sell/if-i-take-out-the-tub-does-a-bathroom-still-count-as-a-full-bath/)
