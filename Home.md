@@ -24,7 +24,9 @@ MO | Monthly
 NG | Negotiable
 
 ## Bedrooms/Bathrooms
-This syntax is split into 5 parts:  (beds) / (total baths), (full baths) , (half bath), (three quarter bath)
+This syntax is split into 5 parts:  (beds) / (total baths), (full baths) , (half bath), (three quarter bath).
+
+
 A property that says "2/2,1,1,0" would mean:
 * 2 beds
 * 2 total bathrooms
