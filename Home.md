@@ -40,3 +40,8 @@ A property that says "2/2,1,1,0" would mean:
 * 0 three-quarter bathrooms
 
 Wondering what counts as a "full" bathroom? [Check out this article.](https://www.realtor.com/advice/sell/if-i-take-out-the-tub-does-a-bathroom-still-count-as-a-full-bath/)
+
+## Some listings are missing on here versus the actual spreadsheet. Why?
+WhereToLive.LA is **not** a 1:1 recreation of the spreadsheet for various reasons. 
+First, every week I remove any listings that have expired or otherwise unavailable.
+Second, I run some statistical anylyses to remove listings that have extreme outliers; i.e 1br/1ba apartments that have 32,000 sqft or 18 bathrooms. Those skew the sliders and make it difficult to filter the rest of the listings.
