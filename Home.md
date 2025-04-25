@@ -45,3 +45,9 @@ Wondering what counts as a "full" bathroom? [Check out this article.](https://ww
 WhereToLive.LA is **not** a 1:1 recreation of the spreadsheet for various reasons. 
 First, every week I remove any listings that have expired or otherwise unavailable.
 Second, I run some statistical anylyses to remove listings that have extreme outliers; i.e 1br/1ba apartments that have 32,000 sqft or 18 bathrooms. Those skew the sliders and make it difficult to filter the rest of the listings.
+
+Example. Here's a distribution of bedrooms in the current database:
+
+and a boxplot:
+
+The outlier of 14 bedrooms is clearly visible here, and a reasonable threshold would be 6 bedrooms. So in this case, I dropped all listings with more than 6 bedrooms.
