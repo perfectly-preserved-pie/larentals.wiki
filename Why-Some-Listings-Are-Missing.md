@@ -15,4 +15,5 @@ Here’s a look at the current bedroom counts in the database:
 ![Bedrooms distribution](https://i.imgur.com/6mESxCq.png)  
 ![Bedrooms boxplot](https://i.imgur.com/xc9cvxM.png)
 
-In the boxplot above, you can clearly see a 14-bedroom outlier. A sensible cutoff is **6 bedrooms**, so any listing with more than 6 bedrooms is excluded.
+In the boxplot above, you can clearly see a 14-bedroom outlier. A sensible cutoff is **6 bedrooms**, so I removed any listing with more than 6 bedrooms.
+These thresholds change every week, depending on the spreadsheet data.
