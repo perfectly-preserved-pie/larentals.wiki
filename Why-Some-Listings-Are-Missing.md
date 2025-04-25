@@ -4,7 +4,7 @@ WhereToLive.LA is **not** a verbatim copy of the source spreadsheet. Listings ma
    Each week, any listings that have expired or are no longer available are filtered out.
 
 2. **Outlier Cleanup**  
-   I run statistical analyses to remove extreme outliers—e.g. a 1 br/1 ba apartment showing 32,000 sqft or a listing with 18 bathrooms. These extremes skew the filtering sliders and make it hard to browse the rest of the inventory.
+   I run statistical analyses to remove extreme outliers. e.g. a 1 br/1 ba apartment showing 32,000 sqft or a listing with 18 bathrooms. These extremes skew the filtering sliders and make it hard to browse the rest of the inventory.
 
 ---
 
